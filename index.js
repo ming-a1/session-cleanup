@@ -36,7 +36,7 @@ import {
 } from './lib/trash.js';
 
 /** Services the deletion path and its browser route require. */
-export const inject = ['sessionPersistence', 'sessionQuery', 'sessions', 'agents', 'connection', 'webServer', 'workspaceRegistry'];
+export const inject = ['sessionPersistence', 'sessionQuery', 'sessions', 'agents', 'webServer', 'workspaceRegistry'];
 
 /** Same-origin endpoint owned by this bundle. */
 const ROUTE = '/session-cleanup/delete';
@@ -465,12 +465,6 @@ async function handleExport(ctx, res, payload) {
  */
 async function handleExportGet(ctx, req, res) {
   try {
-    const rejection = ctx.connection.requestRejection({ headers: req.headers });
-    if (rejection !== undefined) {
-      res.writeHead(rejection);
-      res.end(rejection === 401 ? 'unauthorized' : 'forbidden');
-      return;
-    }
     if (req.method !== 'GET') {
       res.writeHead(405, { allow: 'GET', 'content-type': 'text/plain' });
       res.end('method not allowed');
@@ -517,12 +511,6 @@ async function handleExportGet(ctx, req, res) {
  */
 async function handleImport(ctx, req, res) {
   try {
-    const rejection = ctx.connection.requestRejection({ headers: req.headers });
-    if (rejection !== undefined) {
-      res.writeHead(rejection);
-      res.end(rejection === 401 ? 'unauthorized' : 'forbidden');
-      return;
-    }
     if (req.method !== 'POST') {
       res.writeHead(405, { allow: 'POST', 'content-type': 'text/plain' });
       res.end('method not allowed');
@@ -610,12 +598,6 @@ async function handleImport(ctx, req, res) {
  */
 async function handleRoute(ctx, req, res) {
   try {
-    const rejection = ctx.connection.requestRejection({ headers: req.headers });
-    if (rejection !== undefined) {
-      res.writeHead(rejection);
-      res.end(rejection === 401 ? 'unauthorized' : 'forbidden');
-      return;
-    }
     if (req.method !== 'POST') {
       res.writeHead(405, { allow: 'POST', 'content-type': 'text/plain' });
       res.end('method not allowed');
@@ -798,6 +780,7 @@ export function apply(ctx) {
       ctx.webServer.register({
         kind: 'exact',
         path: ROUTE,
+        auth: 'required',
         handler: (req, res) => {
           void handleRoute(ctx, req, res);
         },
@@ -810,6 +793,7 @@ export function apply(ctx) {
       ctx.webServer.register({
         kind: 'exact',
         path: IMPORT_ROUTE,
+        auth: 'required',
         handler: (req, res) => {
           void handleImport(ctx, req, res);
         },
@@ -822,6 +806,7 @@ export function apply(ctx) {
       ctx.webServer.register({
         kind: 'exact',
         path: EXPORT_ROUTE,
+        auth: 'required',
         handler: (req, res) => {
           void handleExportGet(ctx, req, res);
         },
