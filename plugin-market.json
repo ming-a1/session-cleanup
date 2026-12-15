@@ -24,7 +24,7 @@
         "en": "Adds a sidebar panel that lists workspace sessions to archive, delete to a recycle bin, restore, and inspect conversation transcripts.",
         "zh": "在侧栏新增会话清理面板：按工作区列出会话，可归档、删除到回收站、恢复，并查看对话记录。"
       },
-      "icon": "https://raw.githubusercontent.com/ming-a1/session-cleanup/49139fd4e69f9c4675c2d2af7db3f1b2ea817d9d/icon.svg",
+      "icon": "https://raw.githubusercontent.com/ming-a1/session-cleanup/37835d6fd6d05089b71c5d1557bf075cab7e7de8/icon.svg",
       "author": "ming-a1",
       "homepage": "https://github.com/ming-a1/session-cleanup",
       "repository": {
@@ -40,12 +40,12 @@
       },
       "versions": [
         {
-          "version": "1.9.9",
-          "publishTimestamp": 1794232455,
+          "version": "1.9.10",
+          "publishTimestamp": 1797297937,
           "source": {
             "type": "git",
             "url": "https://github.com/ming-a1/session-cleanup",
-            "commit": "49139fd4e69f9c4675c2d2af7db3f1b2ea817d9d"
+            "commit": "37835d6fd6d05089b71c5d1557bf075cab7e7de8"
           },
           "engines": {}
         }
