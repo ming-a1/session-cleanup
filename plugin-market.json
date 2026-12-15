@@ -15,7 +15,7 @@
   },
   "plugins": [
     {
-      "name": "@local/session-cleanup",
+      "name": "@lls-a1/session-cleanup",
       "title": {
         "en": "Session Cleanup",
         "zh": "会话清理"
@@ -24,7 +24,7 @@
         "en": "Adds a sidebar panel that lists workspace sessions to archive, delete to a recycle bin, restore, and inspect conversation transcripts.",
         "zh": "在侧栏新增会话清理面板：按工作区列出会话，可归档、删除到回收站、恢复，并查看对话记录。"
       },
-      "icon": "https://raw.githubusercontent.com/ming-a1/session-cleanup/37835d6fd6d05089b71c5d1557bf075cab7e7de8/icon.svg",
+      "icon": "https://raw.githubusercontent.com/ming-a1/session-cleanup/f6820c2fec3f2cd99f51fab77780f3f0c0fe9ec9/icon.svg",
       "author": "ming-a1",
       "homepage": "https://github.com/ming-a1/session-cleanup",
       "repository": {
@@ -41,11 +41,11 @@
       "versions": [
         {
           "version": "1.9.10",
-          "publishTimestamp": 1797297937,
+          "publishTimestamp": 1797298236,
           "source": {
             "type": "git",
             "url": "https://github.com/ming-a1/session-cleanup",
-            "commit": "37835d6fd6d05089b71c5d1557bf075cab7e7de8"
+            "commit": "f6820c2fec3f2cd99f51fab77780f3f0c0fe9ec9"
           },
           "engines": {}
         }
