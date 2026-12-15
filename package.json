@@ -1,9 +1,15 @@
 {
-  "name": "@local/session-cleanup",
+  "name": "@lls-a1/session-cleanup",
   "version": "1.9.10",
-  "private": true,
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "description": "Session cleanup panel for DeepSeek Harness workspaces: archive, recycle-bin deletion, restore, and conversation transcripts.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ming-a1/session-cleanup.git"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -16,7 +22,8 @@
     "cordis.patch.yml",
     "lib/*.js",
     "locale/*.json",
-    "icon.svg"
+    "icon.svg",
+    "README.md"
   ],
   "dsh": {
     "bundle": {

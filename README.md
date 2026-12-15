@@ -21,7 +21,13 @@
 
 ## 安装
 
-用插件管理器安装：
+用插件管理器安装（npm）：
+
+```
+@lls-a1/session-cleanup
+```
+
+也可以从 git 安装：
 
 ```
 git+https://github.com/ming-a1/session-cleanup.git

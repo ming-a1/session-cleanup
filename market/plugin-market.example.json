@@ -15,7 +15,7 @@
   },
   "plugins": [
     {
-      "name": "@local/session-cleanup",
+      "name": "@lls-a1/session-cleanup",
       "title": {
         "en": "Session Cleanup",
         "zh": "会话清理"

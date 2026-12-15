@@ -13,7 +13,7 @@
  * caller, and the bundle's `session_cleanup` tool calls the same code.
  */
 window.__ModuleLoader__.load({
-  id: '@local/session-cleanup',
+  id: '@lls-a1/session-cleanup',
   factory(require) {
     const React = require('react');
     const ReactDOM = require('react-dom');
